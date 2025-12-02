@@ -23,3 +23,7 @@ The goal is to understand:
 - Region Insights Dashboard  
 
 ---
+
+
+
+![image alt](https://github.com/yogesh12334/Retail-Sales-Analysis/blob/main/Screenshot%20(584).png?raw=true)
